@@ -43,7 +43,7 @@ Définir le déclencheur
   - Action : Démarrer un programme.
   - Programme/script : powershell.exe
   - Ajouter des arguments :
-    -ExecutionPolicy Bypass -File "E:\Scripts\BackupHyperV.ps1"
+    -ExecutionPolicy Bypass -File "C:\WindowsServerHyperVBackupPwsh\backup.ps1"
 > (Remplacez le chemin par celui de votre script.)
 Conditions et paramètres
 
