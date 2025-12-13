@@ -18,33 +18,40 @@ Ce dépôt contient un script PowerShell conçu pour automatiser la sauvegarde d
 ✅ Étapes pour créer la tâche planifiée
 Ouvrir le Planificateur de tâches
 
-Menu Démarrer → tapez Planificateur de tâches → ouvrez-le.
-Créer une nouvelle tâche
+- Menu Démarrer → 
+  - tapez Planificateur de tâches → 
+  - ouvrez-le.
+  - Créer une nouvelle tâche
 
 Cliquez sur Créer une tâche (pas « Créer une tâche basique » pour plus d’options).
-Donnez un nom clair, par exemple : Sauvegarde Hyper-V.
-Configurer l’exécution avec privilèges élevés
+- Donnez un nom clair, par exemple : Sauvegarde Complète.
+- onfigurer l’exécution avec privilèges élevés
 
-Onglet Général :
+#### Onglet Général :
 Cochez Exécuter avec les privilèges les plus élevés.
 Choisissez Exécuter que l’utilisateur est connecté ou non (utile pour les scripts nocturnes).
 Définir le déclencheur
 
-Onglet Déclencheurs → Nouveau :
-Choisissez la fréquence (quotidienne, hebdomadaire).
-Exemple : tous les jours à 23h00.
-Définir l’action
+#### Onglet Déclencheurs
+- Nouveau :
+  - Choisissez la fréquence (quotidienne, hebdomadaire).
+  - Exemple : tous les jours à 23h00.
+  - Définir l’action
 
-Onglet Actions → Nouveau :
-Action : Démarrer un programme.
-Programme/script : powershell.exe
-Ajouter des arguments :
--ExecutionPolicy Bypass -File "E:\Scripts\BackupHyperV.ps1"
-(Remplacez le chemin par celui de votre script.)
+#### Onglet Actions
+- Nouveau :
+  - Action : Démarrer un programme.
+  - Programme/script : powershell.exe
+  - Ajouter des arguments :
+    -ExecutionPolicy Bypass -File "E:\Scripts\BackupHyperV.ps1"
+> (Remplacez le chemin par celui de votre script.)
 Conditions et paramètres
 
-Onglet Conditions : décochez « Démarrer uniquement si l’ordinateur est sur secteur » si nécessaire.
-Onglet Paramètres : cochez « Exécuter la tâche dès que possible après un démarrage planifié manqué ».
+#### Onglet Conditions :
+décochez « Démarrer uniquement si l’ordinateur est sur secteur » si nécessaire.
+
+#### Onglet Paramètres :
+cochez « Exécuter la tâche dès que possible après un émarrage planifié manqué ».
 Enregistrer et entrer les identifiants
 
 Cliquez OK → entrez les identifiants administrateur.
